@@ -1,0 +1,29 @@
+{
+  "users": {
+    "gvantsa": {
+      "password": "paroli123",
+      "balance": 0.0,
+      "transactions": []
+    },
+    "Ted": {
+      "password": "ted123",
+      "balance": 0.0,
+      "translation": []
+    },
+    "alegra": {
+      "password": "alegragelergames4682",
+      "balance": 0.0,
+      "transactions": []
+    },
+    "alice": {
+      "password": "123",
+      "balance": 0.0,
+      "transactions": []
+    },
+    "jerrom": {
+      "password": "morrow123",
+      "balance": 0.0,
+      "transactions": []
+    }
+  }
+}
