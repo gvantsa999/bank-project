@@ -7,8 +7,25 @@
     },
     "Ted": {
       "password": "ted123",
-      "balance": 0.0,
-      "translation": []
+      "balance": 1.00000023456789e+23,
+      "translation": [],
+      "transactions": [
+        {
+          "type": "deposit",
+          "amount": 346.0,
+          "at": "2026-04-30T16:48:32"
+        },
+        {
+          "type": "deposit",
+          "amount": 2.3456789000000096e+16,
+          "at": "2026-04-30T16:48:45"
+        },
+        {
+          "type": "deposit",
+          "amount": 1e+23,
+          "at": "2026-04-30T17:50:42"
+        }
+      ]
     },
     "alegra": {
       "password": "alegragelergames4682",
@@ -22,6 +39,11 @@
     },
     "jerrom": {
       "password": "morrow123",
+      "balance": 0.0,
+      "transactions": []
+    },
+    "angelina": {
+      "password": "angelina123",
       "balance": 0.0,
       "transactions": []
     }
