@@ -24,6 +24,17 @@
           "type": "deposit",
           "amount": 1e+23,
           "at": "2026-04-30T17:50:42"
+        },
+        {
+          "type": "withdraw",
+          "amount": 123455.0,
+          "at": "2026-05-04T16:35:46"
+        },
+        {
+          "type": "transfer_in",
+          "from": "bob",
+          "amount": 23.0,
+          "at": "2026-05-04T17:34:12"
         }
       ]
     },
@@ -46,6 +57,23 @@
       "password": "angelina123",
       "balance": 0.0,
       "transactions": []
+    },
+    "bob": {
+      "password": "bob123",
+      "balance": 977.0,
+      "transactions": [
+        {
+          "type": "deposit",
+          "amount": 1000.0,
+          "at": "2026-05-04T17:18:46"
+        },
+        {
+          "type": "transfer_out",
+          "to": "Ted",
+          "amount": 23.0,
+          "at": "2026-05-04T17:34:12"
+        }
+      ]
     }
   }
 }
