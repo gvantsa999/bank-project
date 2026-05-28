@@ -1,0 +1,15 @@
+{
+  "users": {
+    "alice": {
+      "password": "testpass123",
+      "balance": 150.0,
+      "transactions": [
+        {
+          "type": "deposit",
+          "amount": 150,
+          "at": "2026-05-25T17:22:01"
+        }
+      ]
+    }
+  }
+}

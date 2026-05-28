@@ -74,6 +74,11 @@
           "at": "2026-05-04T17:34:12"
         }
       ]
+    },
+    "anne": {
+      "password": "  anne123",
+      "balance": 0.0,
+      "transactions": []
     }
   }
 }
