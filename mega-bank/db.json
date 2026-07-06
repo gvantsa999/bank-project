@@ -2,14 +2,74 @@
   "users": {
     "alice": {
       "password": "testpass123",
-      "balance": 150.0,
+      "balance": 4.109221693213506e+22,
       "transactions": [
         {
           "type": "deposit",
           "amount": 150,
           "at": "2026-05-25T17:22:01"
+        },
+        {
+          "type": "deposit",
+          "amount": 345784.0,
+          "at": "2026-05-28T16:54:19"
+        },
+        {
+          "type": "withdraw",
+          "amount": 23.0,
+          "at": "2026-05-28T16:54:39"
+        },
+        {
+          "type": "deposit",
+          "amount": 345555.0,
+          "at": "2026-05-28T17:17:06"
+        },
+        {
+          "type": "deposit",
+          "amount": 2.4656457767755656e+16,
+          "at": "2026-05-28T17:32:04"
+        },
+        {
+          "type": "deposit",
+          "amount": 2.0,
+          "at": "2026-05-28T17:32:16"
+        },
+        {
+          "type": "withdraw",
+          "amount": 44444444444444.0,
+          "at": "2026-05-28T17:32:21"
+        },
+        {
+          "type": "deposit",
+          "amount": 3.4545645754656267e+22,
+          "at": "2026-06-01T15:24:49"
+        },
+        {
+          "type": "deposit",
+          "amount": 44.0,
+          "at": "2026-06-01T15:28:44"
+        },
+        {
+          "type": "withdraw",
+          "amount": 3.0,
+          "at": "2026-06-01T15:28:56"
+        },
+        {
+          "type": "deposit",
+          "amount": 3.0,
+          "at": "2026-06-01T15:28:58"
+        },
+        {
+          "type": "deposit",
+          "amount": 6.546546565465466e+21,
+          "at": "2026-06-13T09:50:38"
         }
       ]
+    },
+    "nana": {
+      "password": "nana123 ",
+      "balance": 0.0,
+      "transactions": []
     }
   }
 }
